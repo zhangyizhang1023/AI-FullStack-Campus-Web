@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+Backend/myenv/
+# 构建产物
+vue_demo/dist/
+# Redis 程序
+Backend/Redis-x64-*/
+# 日志
+*.log
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
